@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - All Around Housing Service</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">ALL AROUND</span>
+                <span class="logo-subtext">HOUSING SERVICE</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Services <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="service-house-renovation.html">House Renovation</a></li>
+                        <li><a href="service-floor-installation.html">Floor Installation</a></li>
+                        <li><a href="service-painting.html">Painting Services</a></li>
+                        <li><a href="service-handyman.html">Handyman Repairs</a></li>
+                        <li><a href="service-fence.html">Fence Installation</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Service Areas <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="area-oakland.html">Oakland</a></li>
+                        <li><a href="area-berkeley.html">Berkeley</a></li>
+                        <li><a href="area-hayward.html">Hayward</a></li>
+                        <li><a href="area-fremont.html">Fremont</a></li>
+                        <li><a href="area-san-leandro.html">San Leandro</a></li>
+                    </ul>
+                </li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="about-hero">
+        <div class="container">
+            <h1 class="animate-on-scroll">Get In Touch</h1>
+            <p class="animate-on-scroll delay-1">Ready to start your project? Contact us for a free estimate</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info animate-on-scroll">
+                    <h2>Let's Talk About Your Project</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:5106883158">(510) 688-3158</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:Allaroundhousing@yahoo.com">Allaroundhousing@yahoo.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Monday - Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 4:00 PM<br>Sunday: By Appointment</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Service Area</h4>
+                                <p>Serving Oakland, Berkeley, Hayward, Fremont, San Leandro, and the greater Bay Area</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container animate-on-scroll delay-1">
+                    <h3>Request a Free Quote</h3>
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Your name">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="(510) 555-0123">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Needed *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="renovation">House Renovation</option>
+                                <option value="flooring">Floor Installation</option>
+                                <option value="painting">Painting Services</option>
+                                <option value="handyman">Handyman Repairs</option>
+                                <option value="fence">Fence Installation</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Project Details *</label>
+                            <textarea id="message" name="message" required placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large" style="width: 100%;">
+                            Send Message <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Map -->
+            <div class="map-container animate-on-scroll">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d251747.876305304!2d-122.26610605!3d37.82717845!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4459%3A0xb16edc0aa1630a0!2sOakland%2C%20CA!5e0!3m2!1sen!2sus!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center animate-on-scroll">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="features-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                <div class="feature-card animate-on-scroll">
+                    <h3>Do you provide free estimates?</h3>
+                    <p>Yes! We offer free, no-obligation estimates for all projects. We'll assess your needs and provide a detailed quote.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-1">
+                    <h3>Are you licensed and insured?</h3>
+                    <p>Absolutely. We are fully licensed and carry comprehensive insurance for your protection and peace of mind.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-2">
+                    <h3>What is your typical timeline?</h3>
+                    <p>Timelines vary by project size. Small repairs may take a day, while full renovations can take several weeks. We'll provide a detailed schedule upfront.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-3">
+                    <h3>Do you offer warranties?</h3>
+                    <p>Yes, we stand behind our work with warranties on labor and materials. Specific terms depend on the project scope.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section section-padding">
+        <div class="container">
+            <div class="cta-content animate-on-scroll">
+                <h2>Ready to Get Started?</h2>
+                <p>Call us today or fill out the form above for your free estimate</p>
+                <div class="cta-buttons">
+                    <a href="tel:5106883158" class="btn btn-primary btn-large">
+                        <i class="fas fa-phone"></i> (510) 688-3158
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <span class="logo-text">ALL AROUND</span>
+                        <span class="logo-subtext">HOUSING SERVICE</span>
+                    </div>
+                    <p>Your trusted partner for all housing services in the Bay Area. Quality craftsmanship, reliable service, and customer satisfaction guaranteed.</p>
+                    <div class="social-links">
+                        <a href="https://share.google/9b7tfl1Q1K6hlu9gr" target="_blank" aria-label="Google Profile"><i class="fab fa-google"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="service-house-renovation.html">House Renovation</a></li>
+                        <li><a href="service-floor-installation.html">Floor Installation</a></li>
+                        <li><a href="service-painting.html">Painting Services</a></li>
+                        <li><a href="service-handyman.html">Handyman Repairs</a></li>
+                        <li><a href="service-fence.html">Fence Installation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:5106883158">(510) 688-3158</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:Allaroundhousing@yahoo.com">Allaroundhousing@yahoo.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Serving the Bay Area</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 All Around Housing Service. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

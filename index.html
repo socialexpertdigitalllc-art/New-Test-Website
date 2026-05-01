@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Around Housing Service - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">ALL AROUND</span>
+                <span class="logo-subtext">HOUSING SERVICE</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Services <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="service-house-renovation.html">House Renovation</a></li>
+                        <li><a href="service-floor-installation.html">Floor Installation</a></li>
+                        <li><a href="service-painting.html">Painting Services</a></li>
+                        <li><a href="service-handyman.html">Handyman Repairs</a></li>
+                        <li><a href="service-fence.html">Fence Installation</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Service Areas <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="area-oakland.html">Oakland</a></li>
+                        <li><a href="area-berkeley.html">Berkeley</a></li>
+                        <li><a href="area-hayward.html">Hayward</a></li>
+                        <li><a href="area-fremont.html">Fremont</a></li>
+                        <li><a href="area-san-leandro.html">San Leandro</a></li>
+                    </ul>
+                </li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slideshow -->
+    <header class="hero">
+        <div class="hero-slideshow">
+            <div class="slide active" style="background-image: url('https://images.pexels.com/photos/4263067/pexels-photo-4263067.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940')"></div>
+            <div class="slide" style="background-image: url('https://images.pexels.com/photos/5691521/pexels-photo-5691521.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940')"></div>
+            <div class="slide" style="background-image: url('https://images.pexels.com/photos/5768284/pexels-photo-5768284.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940')"></div>
+            <div class="slide" style="background-image: url('https://images.pexels.com/photos/4981802/pexels-photo-4981802.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-on-scroll">
+                <span class="title-line">TRANSFORM YOUR</span>
+                <span class="title-line highlight">HOME WITH</span>
+                <span class="title-line">EXCELLENCE</span>
+            </h1>
+            <p class="hero-subtitle animate-on-scroll delay-1">10 Years of Trusted Craftsmanship in the Bay Area</p>
+            <div class="hero-buttons animate-on-scroll delay-2">
+                <a href="contact.html" class="btn btn-primary">Get Free Quote</a>
+                <a href="services.html" class="btn btn-secondary">Our Services</a>
+            </div>
+        </div>
+        <div class="hero-indicators">
+            <button class="indicator active" data-slide="0"></button>
+            <button class="indicator" data-slide="1"></button>
+            <button class="indicator" data-slide="2"></button>
+            <button class="indicator" data-slide="3"></button>
+        </div>
+    </header>
+
+    <!-- Quick Stats Bar -->
+    <section class="stats-bar">
+        <div class="container">
+            <div class="stat-item animate-on-scroll">
+                <span class="stat-number" data-count="10">0</span>
+                <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item animate-on-scroll delay-1">
+                <span class="stat-number" data-count="500">0</span>
+                <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item animate-on-scroll delay-2">
+                <span class="stat-number" data-count="100">0</span>
+                <span class="stat-label">% Satisfaction</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item animate-on-scroll delay-3">
+                <span class="stat-number" data-count="5">0</span>
+                <span class="stat-label">Core Services</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="about-preview section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image animate-on-scroll">
+                    <img src="https://images.pexels.com/photos/28885519/pexels-photo-28885519.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Home Renovation">
+                    <div class="experience-badge">
+                        <span class="badge-number">10+</span>
+                        <span class="badge-text">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content animate-on-scroll delay-1">
+                    <span class="section-tag">WHO WE ARE</span>
+                    <h2 class="section-title">Building Dreams,<br>One Project at a Time</h2>
+                    <p class="about-text">All Around Housing Service has been serving the Bay Area community with exceptional craftsmanship and dedication. Our team of skilled professionals brings your vision to life with precision and care.</p>
+                    <p class="about-text">From complete home renovations to detailed handyman repairs, we approach every project with the same commitment to quality and customer satisfaction.</p>
+                    <a href="about.html" class="btn btn-outline">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center animate-on-scroll">
+                <span class="section-tag">WHAT WE DO</span>
+                <h2 class="section-title">Our Premium Services</h2>
+                <p class="section-subtitle">Comprehensive solutions for all your housing needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll">
+                    <div class="service-image">
+                        <img src="https://images.pexels.com/photos/28885519/pexels-photo-28885519.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="House Renovation">
+                        <div class="service-overlay">
+                            <a href="service-house-renovation.html" class="service-link"><i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>House Renovation</h3>
+                        <p>Complete home transformations that exceed expectations</p>
+                        <a href="service-house-renovation.html" class="service-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="service-card animate-on-scroll delay-1">
+                    <div class="service-image">
+                        <img src="https://images.pexels.com/photos/4263067/pexels-photo-4263067.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Floor Installation">
+                        <div class="service-overlay">
+                            <a href="service-floor-installation.html" class="service-link"><i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Floor Installation</h3>
+                        <p>Premium flooring solutions for every room</p>
+                        <a href="service-floor-installation.html" class="service-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="service-card animate-on-scroll delay-2">
+                    <div class="service-image">
+                        <img src="https://images.pexels.com/photos/9244184/pexels-photo-9244184.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Painting Services">
+                        <div class="service-overlay">
+                            <a href="service-painting.html" class="service-link"><i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Painting Services</h3>
+                        <p>Interior and exterior painting with flawless finishes</p>
+                        <a href="service-painting.html" class="service-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="service-image">
+                        <img src="https://images.pexels.com/photos/32208762/pexels-photo-32208762.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Handyman Repairs">
+                        <div class="service-overlay">
+                            <a href="service-handyman.html" class="service-link"><i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Handyman Repairs</h3>
+                        <p>Expert repairs for all your home maintenance needs</p>
+                        <a href="service-handyman.html" class="service-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="service-card animate-on-scroll delay-1">
+                    <div class="service-image">
+                        <img src="https://images.pexels.com/photos/18900649/pexels-photo-18900649.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Fence Installation">
+                        <div class="service-overlay">
+                            <a href="service-fence.html" class="service-link"><i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Fence Installation</h3>
+                        <p>Custom fencing solutions for privacy and security</p>
+                        <a href="service-fence.html" class="service-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose section-padding">
+        <div class="container">
+            <div class="section-header text-center animate-on-scroll">
+                <span class="section-tag">WHY CHOOSE US</span>
+                <h2 class="section-title">The All Around Difference</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Quality Craftsmanship</h3>
+                    <p>Every project receives our full attention to detail and commitment to excellence</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>On-Time Completion</h3>
+                    <p>We respect your time and deliver projects according to schedule</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Transparent Pricing</h3>
+                    <p>No hidden fees or surprises - clear quotes from the start</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Licensed & Insured</h3>
+                    <p>Full coverage for your peace of mind and protection</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section section-padding">
+        <div class="container">
+            <div class="cta-content animate-on-scroll">
+                <h2>Ready to Start Your Project?</h2>
+                <p>Contact us today for a free consultation and estimate</p>
+                <div class="cta-buttons">
+                    <a href="tel:5106883158" class="btn btn-primary btn-large">
+                        <i class="fas fa-phone"></i> (510) 688-3158
+                    </a>
+                    <a href="contact.html" class="btn btn-outline btn-large">Request Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <span class="logo-text">ALL AROUND</span>
+                        <span class="logo-subtext">HOUSING SERVICE</span>
+                    </div>
+                    <p>Your trusted partner for all housing services in the Bay Area. Quality craftsmanship, reliable service, and customer satisfaction guaranteed.</p>
+                    <div class="social-links">
+                        <a href="https://share.google/9b7tfl1Q1K6hlu9gr" target="_blank" aria-label="Google Profile"><i class="fab fa-google"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="service-house-renovation.html">House Renovation</a></li>
+                        <li><a href="service-floor-installation.html">Floor Installation</a></li>
+                        <li><a href="service-painting.html">Painting Services</a></li>
+                        <li><a href="service-handyman.html">Handyman Repairs</a></li>
+                        <li><a href="service-fence.html">Fence Installation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:5106883158">(510) 688-3158</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:Allaroundhousing@yahoo.com">Allaroundhousing@yahoo.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Serving the Bay Area</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 All Around Housing Service. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
